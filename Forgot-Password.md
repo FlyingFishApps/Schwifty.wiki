@@ -1,0 +1,2 @@
+If you have forgotten your password, simply enter your registered email in the text field and you will promptly receive an email with instructions regarding reseting your password.  
+![SchwiftyForgotPass](http://i.imgur.com/SE2vryR.png)
