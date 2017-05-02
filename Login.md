@@ -1,0 +1,2 @@
+In order to login, you must enter your registered email address as well as the corresponding password. If you have forgot you password, please refer to the forgot password page.  
+![SchwiftLogin](http://i.imgur.com/Ag456tC.png)
