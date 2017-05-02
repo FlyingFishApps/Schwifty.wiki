@@ -1,2 +1,2 @@
-In order to login, you must enter your registered email address as well as the corresponding password. If you have forgot you password, please refer to the forgot password page.  
+In order to login, you must enter your registered email address as well as the corresponding password. If you have forgot you password, please refer to the [Forgot Password](https://github.com/FlyingFishApps/Schwifty/wiki/Forgot-Password) page.  
 ![SchwiftLogin](http://i.imgur.com/Ag456tC.png)
