@@ -5,4 +5,5 @@ Schwifty contains many features to keep your organization on task with little co
 Below is a guide that will help your time with Schwifty easy and enjoyable.
 ## Guide
 * [Registration](https://github.com/FlyingFishApps/Schwifty/wiki/Registration)  
-* [Login](https://github.com/FlyingFishApps/Schwifty/wiki/Login)
+* [Login](https://github.com/FlyingFishApps/Schwifty/wiki/Login)  
+* [Forgot Password](https://github.com/FlyingFishApps/Schwifty/wiki/Forgot-Password)
